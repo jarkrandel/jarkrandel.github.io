@@ -20,7 +20,7 @@ redirect_from:
   <p>If you're interested in learning about Geometric Measure Theory and have the prerequisite knowledge, I highly recommend Jonas Azzam's <a href="https://bobbyshukrallah.github.io/docs/gmt/">notes and videos</a> accompanying his graduate level course.</p>
   </div>
 
-  <div style="flex: 0 0 280px; max-width: 100%;">
+  <div style="flex: 0 0 360px; max-width: 100%;">
     <img src="/images/Lucerne_pic.jpg" alt="Jared Krandel" style="width: 100%; height: auto; border-radius: 6px;" />
   </div>
 </div>
