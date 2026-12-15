@@ -10,8 +10,8 @@ author_profile: true
 2. Jared Krandel and Raanan Schul. [**Iterating the Big-Pieces operator and larger sets**](https://londmathsoc.onlinelibrary.wiley.com/doi/abs/10.1112/blms.12683). *Bull. London Math. Soc.*, 54: 2151-2161, 2022. arXiv: [2108.01581](<https://arxiv.org/abs/2108.01581>)
 3. Jared Krandel. [**Lipschitz decompositions of domains with bilaterally flat boundaries**](https://londmathsoc.onlinelibrary.wiley.com/doi/10.1112/jlms.70128). *Journal of the London Mathematical Society*, 111: e70128, 2025 arXiv: [2208.06740](<https://arxiv.org/abs/2208.06740>)
 4. Jared Krandel. [**Weak Carleson conditions in uniformly rectifiable metric spaces: the WCD and alpha numbers**](https://academic.oup.com/imrn/article/2025/23/rnaf352/8369235). *Int. Math. Res. Not. IMRN*, 2025 (23), December 2025, rnaf352. arXiv: [2403.14479](<https://arxiv.org/abs/2403.14479v3>)
-5. Jared Krandel and Paul Sweeney Jr. **A smooth intrinsic flat limit with negative curvature**. Preprint. arXiv: [2406.15532](<https://arxiv.org/abs/2406.15332>), 2024
-6. Matthew Badger, Jared Krandel, and Vyron Vellis. **Tangents to Lipschitz and Sobolev Images**. Preprint. arXiv: [2601.22473](https://arxiv.org/abs/2601.22473), 2026
+5. Jared Krandel and Paul Sweeney Jr. **A smooth intrinsic flat limit with negative curvature**. Accepted at CVPDE. arXiv: [2406.15532](<https://arxiv.org/abs/2406.15332>), 2024
+6. Matthew Badger, Jared Krandel, and Vyron Vellis. **Tangents to Lipschitz and Sobolev Images**. Accepted at Transactions of the AMS. arXiv: [2601.22473](https://arxiv.org/abs/2601.22473), 2026
 
 ## Talk Slides
 
