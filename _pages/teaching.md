@@ -5,6 +5,15 @@ permalink: /teaching/
 author_profile: true
 ---
 ## Instructor - UC Davis
+* Fall 2026
+   * [MAT 21D](https://www.math.ucdavis.edu/courses/syllabus_detail?cm_id=57): Vector Analysis
+   * [MAT 168](https://www.math.ucdavis.edu/courses/syllabus_detail?cm_id=115): Optimization
+* Spring 2026
+  * [MAT 127A](https://www.math.ucdavis.edu/courses/syllabus_detail?cm_id=73): Real Analysis
+  * [MAT 135B](https://www.math.ucdavis.edu/courses/syllabus_detail?cm_id=81): Stochastic Processes
+* Winter 2026
+  * [MAT 127A](https://www.math.ucdavis.edu/courses/syllabus_detail?cm_id=73): Real Analysis
+  * [MAT 135B](https://www.math.ucdavis.edu/courses/syllabus_detail?cm_id=81): Stochastic Processes
 * Winter 2025
   * [MAT 127B](https://www.math.ucdavis.edu/courses/syllabus_detail?cm_id=74): Real Analysis
 
